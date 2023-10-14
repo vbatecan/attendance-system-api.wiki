@@ -1,4 +1,4 @@
-# Student Management API Documentation
+# Student Management API
 
 Welcome to the Student Management API documentation. This guide provides an overview of the available endpoints and their functionality for managing student records.
 
@@ -100,7 +100,7 @@ or just
 
 ## Delete Student by ID
 
-### DELETE /delete/{id}
+### DELETE /delete/lrn/{lrn}
 
 Delete a student by their unique ID.
 
