@@ -27,7 +27,7 @@ Add a new student.
 
 ```
 {
-  "id": 101123215313,
+  "lrn": 101123215313,
   "firstName": "Whitney",
   "middleName": "S",
   "lastName": "Small",
@@ -65,6 +65,39 @@ Delete a student by providing a `Student` object.
 
 **Response**: Returns a `String` indicating the result of the delete operation, such as "Student was deleted" or "Student does not exist."
 
+```
+{
+  "lrn": 101123215313,
+  "firstName": "Whitney",
+  "middleName": "S",
+  "lastName": "Small",
+  "studentGradeLevel": {
+    "id": 11,
+    "gradeName": "Grade 11"
+  },
+  "sex": "Female",
+  "studentSection": {
+    "sectionId": "XB",
+    "adviser": "Sensei",
+    "room": 1,
+    "gradeLevel": {
+      "id": 1,
+      "gradeName": "Grade 1"
+    },
+    "sectionName": "Diosdado Banatao"
+  },
+  "guardianName": "Olivia G. Ambos ",
+  "contactGuardian": 9203688358,
+  "address": "#random Random St. Lawang Bato Random City",
+}
+
+or just
+
+{
+  lrn: 101123215313
+}
+```
+
 ## Delete Student by ID
 
 ### DELETE /delete/{id}
@@ -78,6 +111,15 @@ Delete a student by their unique ID.
 
 **Response**: Returns a `String` indicating the result of the delete operation, such as "Student was deleted" or "Student does not exist."
 
+Making request to:
+`http://localhost:8080/api/v1/student/delete/id/101123215313`
+is the same as making a request to `http://localhost:8080/api/v1/student/delete` with the data:
+```
+{
+  lrn: 101123215313
+}
+```
+
 ## Search Students by Grade Level
 
 ### GET /search/gradelevel/name/{gradeName}
@@ -90,6 +132,10 @@ Search for students by their grade level's name.
 - `gradeName` (Path Variable): The name of the grade level to search for.
 
 **Response**: Returns an `Iterable` of `Student` objects matching the specified grade level's name. If no students match, an empty iterable is returned.
+
+```
+http://localhost:8080/api/v1/student/search/Grade 11
+```
 
 ## Search Student by ID
 
@@ -115,10 +161,62 @@ Update an existing student's information.
 **Parameters**:
 - `student` (Request Body): The `Student` object containing the updated student information.
 
-**Response**: Returns a `String` indicating the result of the update operation, such as "Student was updated" or "Student does not exist."
-
+**Response**: Returns a `String` indicating the result of the update operation, such as "Student was updated" or "Student does not exist."  
+You can update any student data by changing their personal information except the LRN:
+```
+{
+  "lrn": 101123215313,
+  "firstName": "Whitney",
+  "middleName": "S",
+  "lastName": "Small",
+  "studentGradeLevel": {
+    "id": 11,
+    "gradeName": "Grade 11"
+  },
+  "sex": "Female",
+  "studentSection": {
+    "sectionId": "XB",
+    "adviser": "Sensei",
+    "room": 1,
+    "gradeLevel": {
+      "id": 1,
+      "gradeName": "Grade 1"
+    },
+    "sectionName": "Diosdado Banatao"
+  },
+  "guardianName": "Olivia G. Ambos ",
+  "contactGuardian": 9203688358,
+  "address": "#random Random St. Lawang Bato Random City",
+}
+```
+TO
+```
+{
+  "lrn": 101123215313,
+  "firstName": "Nytri",
+  "middleName": "",
+  "lastName": "Asharia",
+  "studentGradeLevel": {
+    "id": 11,
+    "gradeName": "Grade 11"
+  },
+  "sex": "Female",
+  "studentSection": {
+    "sectionId": "XB",
+    "adviser": "Sensei",
+    "room": 1,
+    "gradeLevel": {
+      "id": 11,
+      "gradeName": "Grade 11"
+    },
+    "sectionName": "Casimiro Del Rosario"
+  },
+  "guardianName": "Baretta",
+  "contactGuardian": 9203688358,
+  "address": "#random Random St. PUNTURIN Random City",
+}
+```
+Please ensure you do not modify the current LRN, as making changes to it might inadvertently affect other students.
 ---
 
 Please note that the actual implementation details of each endpoint are not provided in this documentation. For more detailed information about each endpoint's functionality, refer to the source code and comments in the `StudentController` class.
-
-Thank you for using the Student Management API. If you have any further questions or need assistance, please feel free to reach out.
