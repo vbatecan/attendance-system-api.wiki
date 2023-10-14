@@ -27,7 +27,7 @@ Add attendance for a student.
 
 ```
 {
-    "id": 108631110018,
+    "lrn": 108631110018,
     "firstName": "HELLO ME",
     "middleName": "M.",
     "lastName": "AHHH",
@@ -68,41 +68,36 @@ Update attendance for a student.
 An example:
 ```
 {
-    "id": 102375115215,
-    "firstName": "Student name",
-    "middleName": "S",
-    "lastName": "Ambos",
-    "studentGradeLevel": {
-        "id": 1,
-        "gradeName": "Grade 1"{
-    "id": 1,
-    "date": "2023-10-12T16:00:00.000+00:00",
-    "time": "7:37:23",
-    "attendance_status": "LATE"
-}
+  "id": 136815120162,
+  "firstName": "Clarrise Jolia",
+  "middleName": "G. ",
+  "lastName": "Ambos",
+  "studentGradeLevel": {
+    "id": 11,
+    "gradeName": "Grade 11"
+  },
+  "sex": "Female",
+  "studentSection": {
+    "sectionId": "DB",
+    "adviser": "Blandeux",
+    "room": 2,
+    "gradeLevel": {
+      "id": 11,
+      "gradeName": "Grade 11"
     },
-    "sex": "Male",
-    "studentSection": {
-        "sectionId": "AA",
-        "adviser": "Marietta",
-        "room": 1,
-        "gradeLevel": {
-            "id": 1,
-            "gradeName": "Grade 1"
-        },
-        "sectionName": "Diosdado Banatao"
-    },
-    "guardianName": "Imogene Price",
-    "contactGuardian": 9343338128,
-    "address": "Makalat St. Novaliches Bayan Novaliches City",
-    "attendances": [
-        {
-            "id": 1,
-            "date": "2023-10-12T16:00:00.000+00:00",
-            "time": "7:37:23",
-            "attendance_status": "LATE"
-        }
-    ]
+    "sectionName": "Diosdado Banatao"
+  },
+  "guardianName": "Olivia G. Ambos ",
+  "contactGuardian": 9203688358,
+  "address": "#7 Malinis St. Lawang Bato Valenzuela City",
+  "attendances": [
+    {
+      "id": 8,
+      "date": "2023-10-12T16:00:00.000+00:00",
+      "time": "08:00:00",
+      "attendance_status": "LATE"
+    }
+  ]
 }
 ```
 
@@ -123,10 +118,10 @@ An example:
 ```
 and this data will be deleted.
 {
-    "id": 1,
-    "date": "2023-10-12T16:00:00.000+00:00",
-    "time": "7:37:23",
-    "attendance_status": "LATE"
+  "id": 8,
+  "date": "2023-10-12T16:00:00.000+00:00",
+  "time": "08:00:00",
+  "attendance_status": "LATE"
 }
 ```
 **This attendance came from the data of Update example above, it will delete that attendance**
