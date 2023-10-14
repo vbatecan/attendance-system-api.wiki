@@ -1,4 +1,4 @@
-# Student Management API
+# Student Management API Documentation
 
 Welcome to the Student Management API documentation. This guide provides an overview of the available endpoints and their functionality for managing student records.
 
