@@ -217,6 +217,5 @@ TO
 }
 ```
 Please ensure you do not modify the current LRN, as making changes to it might inadvertently affect other students.
----
 
 Please note that the actual implementation details of each endpoint are not provided in this documentation. For more detailed information about each endpoint's functionality, refer to the source code and comments in the `StudentController` class.
