@@ -8,15 +8,15 @@ Access attendance-related functionalities through the following endpoint:
 
 ## Students
 Manage student-related operations using this endpoint:
-- [http://HOST:PORT/api/v1/student](http://HOST:PORT/api/v1/student)
+- [http://HOST:PORT/api/v1/student](https://github.com/llTheBlankll/attendance-system-api/wiki/Grade-Level-Management)
 
 ## Sections
 For section management and related actions, visit this endpoint:
-- [http://HOST:PORT/api/v1/section](http://HOST:PORT/api/v1/section)
+- [http://HOST:PORT/api/v1/section](https://github.com/llTheBlankll/attendance-system-api/wiki/Section-Management)
 
 ## Grade Level
 Handle grade level-related tasks through this dedicated endpoint:
-- [http://HOST:PORT/api/v1/gradelevel](http://HOST:PORT/api/v1/gradelevel)
+- [http://HOST:PORT/api/v1/gradelevel](https://github.com/llTheBlankll/attendance-system-api/wiki/Student-Management)
 
 For a more detailed overview of the available functions within each section, please click the links provided above to access specific documentation.
 
