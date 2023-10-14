@@ -68,8 +68,8 @@ Update attendance for a student.
 An example:
 ```
 {
-  "id": 136815120162,
-  "firstName": "Clarrise Jolia",
+  "id": 1368151200612,
+  "firstName": "Mariiase Jolia",
   "middleName": "G. ",
   "lastName": "Ambos",
   "studentGradeLevel": {
@@ -79,7 +79,7 @@ An example:
   "sex": "Female",
   "studentSection": {
     "sectionId": "DB",
-    "adviser": "Blandeux",
+    "adviser": "Sensei",
     "room": 2,
     "gradeLevel": {
       "id": 11,
@@ -87,9 +87,9 @@ An example:
     },
     "sectionName": "Diosdado Banatao"
   },
-  "guardianName": "Olivia G. Ambos ",
-  "contactGuardian": 9203688358,
-  "address": "#7 Malinis St. Lawang Bato Valenzuela City",
+  "guardianName": "Barretta G. Tide",
+  "contactGuardian": 9203382318,
+  "address": "#random Random St. Lawang Bato Random City",
   "attendances": [
     {
       "id": 8,
