@@ -4,7 +4,7 @@ We are pleased to provide you with a comprehensive guide to the various endpoint
 
 ## Attendance
 Access attendance-related functionalities through the following endpoint:
-- [http://HOST:PORT/api/v1/attendance](http://HOST:PORT/api/v1/attendance)
+- [http://HOST:PORT/api/v1/attendance](https://github.com/llTheBlankll/attendance-system-api/wiki/Attendance-Endpoints)
 
 ## Students
 Manage student-related operations using this endpoint:
